@@ -18,7 +18,7 @@
     "@autolibras/gloss-rules": "*",
     "@autolibras/stt-web": "*",
     "@autolibras/vlibras": "*",
-    "hls.js": "^1.7.4"
+    "hls.js": "^1.7.5"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
